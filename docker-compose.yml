@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    container_name: mysite11
+    ports:
+      - "8000:8000"
+    environment:
+      DJANGO_DEBUG: "1"
+      DJANGO_ALLOWED_HOSTS: "*"
+    restart: always
