@@ -1,13 +1,9 @@
 from django.contrib import admin
-from django.http import HttpResponse
-from django.urls import path
-
-
-def home(request):
-    return HttpResponse("Приложение mysite11 работает!")
+from django.urls import path, include
+from shop import views
 
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("", home),
+    path("", include("shop.urls")),
 ]
