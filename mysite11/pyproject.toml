@@ -3,7 +3,7 @@ name = "mysite11"
 version = "0.1.0"
 description = "Django project for practical work"
 authors = [
-    { name = "Ala Pogosian", email = "ваш_email@example.com" }
+    { name = "Ala Pogosian", email = "ala@example.com" }
 ]
 readme = "README.md"
 requires-python = ">=3.11"
